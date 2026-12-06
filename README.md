@@ -27,7 +27,8 @@ Google AppSheet の現行エディタ（New Editor）および最新仕様を基
 - [x] 第1章：AppSheetの動作原理とライセンスの現実（[`book/01_chapter01.md`](./book/01_chapter01.md)）
 - [x] 第2章：現行エディタの画面構造と迷わない操作導線（[`book/02_chapter02.md`](./book/02_chapter02.md)）
 - [x] 第3章：AppSheet独自用語・英語概念 徹底辞典（[`book/03_chapter03.md`](./book/03_chapter03.md)）
-- [ ] 第2部（第4章〜第6章）：現行エディタ全設定メニュー・全項目完全辞典
+- [x] 第4章：`Settings` メニュー全項目リファレンス（[`book/04_chapter04.md`](./book/04_chapter04.md)）
+- [ ] 第5章〜第6章（第2部残り）：`Security`・`Manage`・`My account`／`Data` テーブル＆カラム辞典
 - [ ] 第3部〜第7部（第7章〜第24章）および巻末付録（A〜F）
 
 ## 品質監査の実行方法
@@ -35,5 +36,5 @@ Google AppSheet の現行エディタ（New Editor）および最新仕様を基
 各章の完了時に以下のコマンドを実行し、全項目 `PASS`（違反 `0`、文長 `CV >= 0.45`、文頭接続詞率 `<= 10%`）を確認している。
 
 ```bash
-python3 book/scripts/verify_humanized_text.py book/00_front_matter.md book/01_chapter01.md book/02_chapter02.md book/03_chapter03.md
+python3 book/scripts/verify_humanized_text.py book/00_front_matter.md book/01_chapter01.md book/02_chapter02.md book/03_chapter03.md book/04_chapter04.md
 ```
